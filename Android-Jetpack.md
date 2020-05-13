@@ -28,13 +28,19 @@ http://t-miliya612.hatenablog.com/entry/2018/05/13/030607
 
 https://github.com/android/architecture-components-samples
 
-### Android Jetpack Navigationで画面遷移する
+### Navigationで画面遷移する
 
 https://qiita.com/tick-taku/items/2fdcef6f522f61f1545e
 
-### ［Android］Room を使ったサンプルと解説
+### Room を使ったサンプルと解説
 
 https://qiita.com/kaleidot725/items/34f29efaeb6d836e010e
+
+### KTX
+
+KotlinでAndroid アプリを開発する上で便利な機能をまとめた
+
+https://developer.android.com/kotlin/ktx?hl=ja
 
 # 開発環境
 
