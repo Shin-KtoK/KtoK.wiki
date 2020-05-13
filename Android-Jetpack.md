@@ -76,6 +76,10 @@ TargetAPIを28以上にする必要がある。
 
 Android Studio 3.3以上にする必要がある。
 
+
+***
+
+
 # サンプルプログラム
 
 ## MemoSample
