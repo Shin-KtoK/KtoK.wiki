@@ -38,9 +38,13 @@ https://qiita.com/kaleidot725/items/34f29efaeb6d836e010e
 
 ### KTX
 
-KotlinでAndroid アプリを開発する上で便利な機能をまとめた
+KotlinでAndroid アプリを開発する上で便利な機能をまとめたもの
 
 https://developer.android.com/kotlin/ktx?hl=ja
+
+Android KTX の紹介: Kotlin による Android 開発がさらに快適に
+
+https://developers-jp.googleblog.com/2018/02/introducing-android-ktx-even-sweeter.html
 
 # 開発環境
 
