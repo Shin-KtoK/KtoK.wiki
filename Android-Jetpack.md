@@ -2,7 +2,7 @@
 
 ## Android Jetpack
 
-「Jetpack is a set of libraries, tools and architectural guidance to help make it quick and easy to build great Android apps.」
+### 「Jetpack is a set of libraries, tools and architectural guidance to help make it quick and easy to build great Android apps.」
 
 公式サイトより
 
