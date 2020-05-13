@@ -6,12 +6,6 @@
 
 →公式サイトより
 
-### 条件
-
-TargetAPIを28以上にする必要がある。
-
-Android Studio 3.3以上にする必要がある。
-
 https://developer.android.com/jetpack
 
 # 開発環境
@@ -23,6 +17,12 @@ Android Studio 3.6.3
 Kotlin 1.3.5
 
 Gradle 5.6.4
+
+### 条件
+
+TargetAPIを28以上にする必要がある。
+
+Android Studio 3.3以上にする必要がある。
 
 
 
