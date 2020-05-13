@@ -6,7 +6,11 @@
 
 →公式サイトより
 
-注意：TargetAPIを28以上にする必要がある。
+### 条件
+
+TargetAPIを28以上にする必要がある。
+
+Android Studio 3.3以上にする必要がある。
 
 https://developer.android.com/jetpack
 
