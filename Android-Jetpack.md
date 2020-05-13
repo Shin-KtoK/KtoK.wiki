@@ -1,4 +1,4 @@
-# 用語
+# 概要
 
 ## Android Jetpack
 
