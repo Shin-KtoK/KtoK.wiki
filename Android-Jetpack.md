@@ -10,9 +10,13 @@ https://developer.android.com/jetpack
 
 # サンプル
 
-Samples for Android Architecture Components
+### Samples for Android Architecture Components
 
 https://github.com/android/architecture-components-samples
+
+### Android Jetpack Navigationで画面遷移する
+
+https://qiita.com/tick-taku/items/2fdcef6f522f61f1545e
 
 # 開発環境
 
