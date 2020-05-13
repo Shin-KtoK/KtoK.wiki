@@ -1,6 +1,6 @@
 # 用語
 
-Android Jetpack
+## Android Jetpack
 
 「Jetpack is a set of libraries, tools and architectural guidance to help make it quick and easy to build great Android apps.」
 
@@ -10,7 +10,7 @@ Android Jetpack
 
 https://developer.android.com/jetpack
 
-Android KTX
+## Android KTX
 
 Android用のKotlin拡張関数を集めたもの
 
