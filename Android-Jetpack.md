@@ -32,6 +32,10 @@ http://t-miliya612.hatenablog.com/entry/2018/05/13/030607
 
 https://github.com/android/architecture-components-samples
 
+
+***
+
+
 # Jetpack 各ライブラリ
 
 ### Navigationで画面遷移する
@@ -51,6 +55,10 @@ https://developer.android.com/kotlin/ktx?hl=ja
 Android KTX の紹介: Kotlin による Android 開発がさらに快適に
 
 https://developers-jp.googleblog.com/2018/02/introducing-android-ktx-even-sweeter.html
+
+
+***
+
 
 # 開発環境
 
