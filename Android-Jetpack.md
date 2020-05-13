@@ -10,7 +10,9 @@
 
 https://developer.android.com/jetpack
 
-# 環境
+# 開発環境
+
+Mac OS 10.15.4 （Catalina）
 
 Android Studio 3.6.3
 
