@@ -76,5 +76,11 @@ TargetAPIを28以上にする必要がある。
 
 Android Studio 3.3以上にする必要がある。
 
+# サンプルプログラム
 
+## MemoSample
+
+Jetpackを使った簡単なメモアプリ
+
+https://github.com/Shin-KtoK/Android
 
