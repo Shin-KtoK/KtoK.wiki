@@ -10,9 +10,9 @@ https://developer.android.com/jetpack
 
 # サンプル
 
-Github Android Samples
+Samples for Android Architecture Components
 
-https://github.com/android
+https://github.com/android/architecture-components-samples
 
 # 開発環境
 
