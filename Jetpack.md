@@ -10,12 +10,6 @@
 
 https://developer.android.com/jetpack
 
-## Android KTX
-
-Android用のKotlin拡張関数を集めたもの
-
-公式：https://developer.android.com/kotlin/ktx
-
 # 環境
 
 Android Studio 3.6.3
