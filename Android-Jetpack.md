@@ -4,9 +4,13 @@
 
 「Jetpack is a set of libraries, tools and architectural guidance to help make it quick and easy to build great Android apps.」
 
-→公式サイトより
+公式サイトより
 
 https://developer.android.com/jetpack
+
+### GoogleI/O行ってないけどAndroid Jetpack気になったので調べてみた
+
+http://t-miliya612.hatenablog.com/entry/2018/05/13/030607
 
 # サンプル
 
