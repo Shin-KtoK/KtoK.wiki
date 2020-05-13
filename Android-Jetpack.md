@@ -18,6 +18,10 @@ https://github.com/android/architecture-components-samples
 
 https://qiita.com/tick-taku/items/2fdcef6f522f61f1545e
 
+### ［Android］Room を使ったサンプルと解説
+
+https://qiita.com/kaleidot725/items/34f29efaeb6d836e010e
+
 # 開発環境
 
 Mac OS 10.15.4 （Catalina）
