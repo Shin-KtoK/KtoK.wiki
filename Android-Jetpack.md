@@ -14,6 +14,10 @@ https://developer.android.com/jetpack
 
 https://github.com/android/sunflower
 
+### 動画：Jetpackのアセンブル
+
+https://youtu.be/2h-vuXC0SF8
+
 ### GoogleI/O行ってないけどAndroid Jetpack気になったので調べてみた
 
 http://t-miliya612.hatenablog.com/entry/2018/05/13/030607
